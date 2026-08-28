@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main()
+ {
+    int Batch = 2026;
+    char Section = 'A';
+    float EntryScore = 82.75;
+    double Fee = 148500.50;
+
+    printf("\tFAST-NUCES STUDENT PROFILE CARD\n");
+    printf("Batch Year:\t%d\n", Batch);
+    printf("Section:\t%c\n", Section);
+    printf("Test Score:\t%.2f\n", EntryScore);
+    printf("Semester Fee:\tPKR %.2f\n", Fee);
+    printf("Motto:\t\t\"Small daily steps lead to big success\"\n");
+
+
+    return 0;
